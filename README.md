@@ -1,30 +1,32 @@
-# Responsive Portfolio Website Bianca
+# Santhosh Kumar S | Software & AI Engineer Portfolio
 
-This project is part of a step-by-step YouTube tutorial in which we build a responsive portfolio website Bianca from scratch using HTML, CSS and JavaScript.
+Modern, responsive portfolio website built for **Santhosh Kumar S**, showcasing Python, Full-Stack Engineering, Generative AI (RAG / LangChain), Machine Learning, and Power BI analytics work.
 
-## 🎬 [Watch the Demo & Code](https://youtu.be/JSFIGIA9Zrk) 
+---
 
-![preview img](/preview.png) 
+## Profile Overview
+- **Role:** Python Developer &bull; Software &amp; AI Engineer
+- **Degree:** Master of Computer Applications (MCA) &bull; Rathinam Technical Campus (CGPA: `8.0 / 10`)
+- **Internship:** Software / Python Developer Intern &bull; Magizh Technologies (Dec 2025 – May 2026)
+- **Email:** ssksanthoshkumar1433@gmail.com
+- **Phone:** +91 9585957507
+- **LinkedIn:** [linkedin.com/in/santhosh-kumar-s-1934022b7](https://www.linkedin.com/in/santhosh-kumar-s-1934022b7/)
+- **GitHub:** [github.com/santhoshkumar7507](https://github.com/santhoshkumar7507)
 
-## 📌 Project Features
-- Fully responsive portfolio website Bianca (Mobile First Methodology).
-- Clear and semantic HTML structure.
-- Use of CSS variables and modern JavaScript functions.
-- Smooth scrolling between sections.
-- Scroll animations.
-- Compatible with all modern browsers and devices.
+---
 
-## 📦 Download the resources directly
-1. Click the green **code** button.
-2. Click **Download ZIP**.
-3. Extract the ZIP file and open the project in your code editor.
+## Key Sections & Features
+- **Interactive Hero Showcase:** Custom-processed studio portrait, cyber-grid backdrop, dynamic Typed.js role switcher, core stack quick chips, alphanumeric highlight bar (`250+ DSA`, `8.0 / 10`), and rotating scroll indicator.
+- **Featured Resume Projects (`#work`):**
+  1. **FoodRush – Real-Time Food Delivery Platform** (`ReactJS`, `FastAPI`, `PostgreSQL`, `WebSockets`)
+  2. **Bookified – AI Voice Book Platform** (`Next.js`, `Vapi`, `ElevenLabs`, `MongoDB`)
+  3. **Healthcare Management & Analytics Portal** (`Python`, `Scikit-Learn`, `LangChain (RAG)`, `Power BI`, `FastAPI`, `ReactJS`)
+- **Interactive Services Accordion (`#service`):** Full-Stack Web Development, Backend & RESTful APIs, Generative AI / LLMs / RAG, AI/ML & Power BI Analytics, and Real-Time Sync / DevOps.
+- **Skills Matrix (`#skills`):** 6 structured skill cards with dedicated custom/Devicon SVG logos across Programming Languages, Generative AI & LLMs, AI/ML & BI Analytics, Frontend Frameworks, Backend & APIs, and Databases, DevOps & CS.
+- **Dedicated Internship & Education Sections (`#internship`, `#education`):** Magizh Technologies internship breakdown, MCA & BCA academic records, NPTEL/Infosys/Coursera/Udemy certifications, `250+` DSA / NeetCode 150 problem solving, and Code Cubical 5.0 Hackathon.
+- **Interactive UI Effects:** Scroll progress bar, cursor-tracking card spotlights, click pulse animations, section-arrival highlights, custom desktop cursor, and full multi-breakpoint responsiveness.
 
-## 📥 Clone or Fork the repository
-You can **clone** the repository to your local machine or **fork** it in your GitHub account to get all the project's resources.
+---
 
-```bash
-# Clone the repository using HTTPS
-git clone https://github.com/bedimcode/responsive-porfolio-website-Bianca.git
-```
-
-Designed & developed with ❤️ by **[Bedimcode](https://www.youtube.com/@Bedimcode)** 
+## Run Locally
+Open `index.html` directly in your browser or serve the folder with VS Code **Live Server**.
